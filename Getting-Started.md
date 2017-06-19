@@ -1,5 +1,3 @@
-Welcome to the Meteor-Destroy-Vox wiki ! You can find here all the technical documentation you need to easily install the project on your system, run and continue it.
-
 # Prerequisites
 - **JDK8:** You can follow [this link](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) to install the Java Development Kit 8 for your system.
 - **Android Studio:** You can follow [this link](https://developer.android.com/studio/index.html) to download android studio.

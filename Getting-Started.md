@@ -7,3 +7,6 @@
 
 # Installation
 After the installation of all the prerequisites, you can clone or download the project and open it in Android Studio. If the programm ask you to synchronize the gradle or anything like that, accept. It will be install all dependancies to works fine.
+
+# Lib GDX
+The game is developed with the Lib GDX library, if you want to see the official documentation you can follow [this link](https://libgdx.badlogicgames.com/nightlies/docs/api/).

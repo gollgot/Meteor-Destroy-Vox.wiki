@@ -1,1 +1,1 @@
-dwdqwdq
+Welcome to the Meteor-Destroy-Vox wiki ! You can find here all the technical documentation you need to easily install the project on your system, run and continue it.

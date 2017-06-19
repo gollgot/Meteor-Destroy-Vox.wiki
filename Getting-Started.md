@@ -4,3 +4,6 @@
 - **Android SDK 16 or higher:** I guarantee that the app works with the API level 16 (Android 4.1 Jelly Bean) and higher. It even should works with a minimum API level of 9 (Android 2.3 Gingerbread) but I didn't try it. To install a new Android SDK in Android Studio you can follow [this link](https://developer.android.com/studio/intro/update.html).
 
 *Be carefull to accept that the installer set the datas he needs on your system PATH when you install all prerequisite componements. This way you prevent possible problems for later.*
+
+# Installation
+After the installation of all the prerequisites, you can clone or download the project and open it in Android Studio. If the programm ask you to synchronize the gradle or anything like that, accept. It will be install all dependancies to works fine.

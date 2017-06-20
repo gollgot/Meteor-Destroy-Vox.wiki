@@ -13,4 +13,6 @@
 
 [Assets](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/Assets)
 
+[To Do](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/To-Do)
+
 [Credits](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/Credits)

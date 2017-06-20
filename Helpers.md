@@ -12,7 +12,7 @@ e.g for a sprite width:
  - The second column is my phone screen, 1080px width
 
 | Standard | My screen |
-| -------- |: -------: |
+| -------- | ---------:|
 | 1440 px  |  1080 px  |
 | 500 px   |     ?     |
 

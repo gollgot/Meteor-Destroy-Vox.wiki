@@ -1,4 +1,4 @@
-This project was done for the school, so I don't have an API in the internet. We worked with a local API. If you want to play this game with your own API, here is an example of the Json returned by the API :
+This project was done for the school, so I don't have any API in the internet, we worked with a local API. If you want to play this game with your own API, here is an example of the Json returned by the API :
 
 ```json
 {  

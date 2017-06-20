@@ -9,6 +9,8 @@
 
 [Helpers](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/Helpers)
 
+[Vocabulary API](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/Vocabulary-API)
+
 [Assets](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/Assets)
 
 [Credits](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/Credits)

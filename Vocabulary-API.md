@@ -1,5 +1,6 @@
 This project was done for the school, so I don't have an API in the internet. We worked with a local API. If you want to play this game with your own API, here is an example of the Json returned by the API :
 
+```json
 {  
    "mId":"1",
    "mTitle":"Les Couleurs",
@@ -36,5 +37,5 @@ This project was done for the school, so I don't have an API in the internet. We
       }
    ]
 }
-
+```
 *In the HttpManager.java class I used a personnal URL where I hosted a simple php file which displayed a simple Json vocabulary of color words. You can use it to try the game.*

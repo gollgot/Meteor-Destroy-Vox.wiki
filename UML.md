@@ -4,3 +4,11 @@ I created a class diagram which describes the structure of the project and the r
 **The class diagram**
 [![Class Diagram](https://github.com/gollgot/Meteor-Destroy-Vox/blob/master/wiki/uml/Class%20Diagram.png)](https://raw.githubusercontent.com/gollgot/Meteor-Destroy-Vox/master/wiki/uml/Class%20Diagram.png)
 
+## Sequence Diagram of States management
+I used a custom management of states. You can find below the image of a sequence diagram which describe hom works the states management of the game from the first class call (meteorDestroy) and the last state (GameOverState).
+
+[![Sequence Diagram of states management](https://github.com/gollgot/Meteor-Destroy-Vox/blob/master/wiki/uml/Sequence%20Diagram%20-%20States.png)](https://raw.githubusercontent.com/gollgot/Meteor-Destroy-Vox/master/wiki/uml/Sequence%20Diagram%20-%20States.png)
+
+
+
+

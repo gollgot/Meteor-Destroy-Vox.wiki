@@ -12,3 +12,13 @@ After that you can run the app on your device or an Android Virtual Device.
 
 # Lib GDX
 The game is developed with the Lib GDX library, if you want to see the official documentation you can follow [this link](https://libgdx.badlogicgames.com/nightlies/docs/api/).
+
+
+# Possible Problems
+I can't install the APK on my device :
+
+- To install a "unofficial" you must setting up your device : Settings -> Security and lock screen -> Allow to installation from unknown sources
+
+I can't run the app from android studio to my device (usb linked) :
+
+- be sure that you have all the usb driver required for your type of device. E.g : For a Samsung device you must have the [Samsung drivers](https://www.tweakbit.com/land/driver-updater/support/?content=ppcdubrands&build=ppc1&exit=false&instructions=1&kw=Samsung&gclid=CPONr9GZzdQCFckV0wodFo8KKA) installed. 

@@ -1,3 +1,3 @@
 You can find all the assets I used in the **Assets** folder in the project folder. The are all the sprites (png + psd), the audios, the fonts.
 
-All the images are defined for a 1440 x 2560 screen, this is a big standard I choose because I created 2 methods that return a proportional width ot height for any mobile which is lesser. Follow the [helpers wiki page](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/Helpers) to have more details.
+All the images are defined for a 1440 x 2560 screen, this is a big standard I choose because I created 2 methods that return a proportional width or height for any mobile which is lesser. Follow the [helpers wiki page](https://github.com/gollgot/Meteor-Destroy-Vox/wiki/Helpers) to have more details.

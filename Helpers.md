@@ -1,4 +1,4 @@
-I created an Helpers class in `Meteor-Destroy-Vox/core/src/ch/cpnv/vox/meteor_destroy/Helpers.java` that contains some public static methods and variables we can help us,  I will describe you these things.
+I created an Helpers class in `core/src/ch/cpnv/vox/meteor_destroy/Helpers.java` that contains some public static methods and variables we can help us,  I will describe you these things.
 
 ## MOBILE_WIDTH and MOBILE_HEIGHT
 These two variables are the resolution in pixel of your device. I created these variables because this is more attractive to use the name MOBILE_HEIGHT than Gdx.graphics.getHeight().

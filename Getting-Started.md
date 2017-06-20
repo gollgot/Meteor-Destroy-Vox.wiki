@@ -11,7 +11,7 @@ After the installation of all the prerequisites, you can clone or download the p
 After that you can run the app on your device or an Android Virtual Device.
 
 # Lib GDX
-The game is developed with the Lib GDX library, if you want to see the official documentation you can follow [this link](https://libgdx.badlogicgames.com/nightlies/docs/api/).
+The game is developed with the [Lib GDX library](https://libgdx.badlogicgames.com/), if you want to see the official technical Java documentation you can follow [this link](https://libgdx.badlogicgames.com/nightlies/docs/api/).
 
 
 # Possible Problems

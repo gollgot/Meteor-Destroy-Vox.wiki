@@ -1,7 +1,7 @@
-#Sprites, fonts, sound effect
+# Sprites, fonts, sound effect
 I found all my sprites, fonts and sound effects on [kenney.nl](https://www.kenney.nl/)
 
-#Audio
+# Audio
 I found my audios on [opengameart.org](https://opengameart.org)
 
 - MenuState audio : Binary Architect.ogg from **Trevor Lentz**

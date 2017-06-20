@@ -1,1 +1,1 @@
-# Assets
+You can find all the assets I used in the **Assets** folder in the project folder. The are all the sprites (png + psd), the audios, the fonts.
